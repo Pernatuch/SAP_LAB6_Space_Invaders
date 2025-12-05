@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Space Invaders</title>
+</head>
+<body>
+<div class="game-container">
+    <canvas width="800" height="600" id="screen"></canvas>
+
+    <div id="gameOverOverlay" class="game-over-overlay hidden">
+        <div class="game-over-content">
+            <h2>GAME OVER</h2>
+            <div class="final-score">
+                Final Score: <span id="finalScore">0</span>
+            </div>
+            <button id="restartButton" class="restart-btn">PLAY AGAIN</button>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>

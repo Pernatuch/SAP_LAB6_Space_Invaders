@@ -1,0 +1,63 @@
+body {
+    background: black;
+    margin: 0;
+    padding: 0;
+}
+
+.game-container {
+    position: relative;
+    width: 800px;
+    margin: 100px auto 0;
+}
+
+canvas {
+    background: white;
+    display: block;
+}
+
+/* Game Over */
+.game-over-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-over-content {
+    background: #222;
+    border: 3px solid red;
+    padding: 30px;
+    text-align: center;
+}
+
+.game-over-content h2 {
+    color: #f33;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.final-score {
+    color: #fc0;
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+.restart-btn {
+    background: #06c;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    font-size: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.restart-btn:hover {
+    background: #08f;
+}
+
+.hidden {
+    display: none;
+}
